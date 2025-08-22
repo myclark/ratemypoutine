@@ -6,19 +6,14 @@
 		<q-header elevated>
 			<q-toolbar>
 				<q-toolbar-title>Rate My Poutine</q-toolbar-title>
+				<q-space />
+				<q-btn flat dense icon="home" to="/" />
+				<q-btn flat dense icon="add" to="/submit" />
 			</q-toolbar>
 		</q-header>
 
 		<q-page-container>
-			<q-page padding>
-				<div class="q-pa-md">
-					<q-card>
-						<q-card-section>
-							Welcome to Rate My Poutine (modernized)
-						</q-card-section>
-					</q-card>
-				</div>
-			</q-page>
+			<router-view />
 		</q-page-container>
 	</q-layout>
 </template>
